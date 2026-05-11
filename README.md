@@ -7,11 +7,11 @@
 - [Description of Datasets]
 - [Project Proposal](#project-proposal)
 
-### Team Members
+## Team Members
 Sina Berthold, Ronja Hornschuh, Ansgar Jahn & Jannik Maurus
 --- 
 
-### ILC Cells Analysis
+## ILC Cells Analysis
 Innate Lymphoid Cells (ILCs) are a family of immune cells that play crucial roles in tissue homeostasis, inflammation, and host defense, mirroring the functions of T helper cells but acting in an adaptive immunity-independent manner. 
 They differentiate into subsets like ILC1, ILC2, and ILC3, each with distinct cytokine profiles and tissue-specific functions.
 
