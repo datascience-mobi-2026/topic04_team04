@@ -1,4 +1,4 @@
-from config import PRCD, RAW, RESULTS, ROOT, DATEN, AUSGABE
+from config import PRCD, RAW, RESULTS, ROOT
 
 print("ROOT:   ", ROOT)
 print("RAW:    ", RAW)
