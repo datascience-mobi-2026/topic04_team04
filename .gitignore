@@ -1,3 +1,8 @@
 Datasets/Dataset 1: Processed ATAC-seq data and called peaks/ImmGenATAC18_AllOCRsInfo.csv
 Datasets/Dataset 1/ImmGenATAC18_AllOCRsInfo.csv
 raw/
+prcd/
+results/
+__pycache__/
+*.pyc
+.env
