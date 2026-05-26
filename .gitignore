@@ -5,4 +5,6 @@ prcd/
 results/
 __pycache__/
 *.pyc
-.env
+.envraw/Datasets/
+results/
+prcd/
