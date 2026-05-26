@@ -5,11 +5,13 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "anndata>=0.12.6",
     "matplotlib>=3.10.9",
     "numpy>=2.4.4",
     "openpyxl>=3.1.5",
     "panda>=0.3.1",
     "pandas>=3.0.3",
     "pathlib>=1.0.1",
+    "scanpy>=1.12.1",
     "seaborn>=0.13.2",
 ]
