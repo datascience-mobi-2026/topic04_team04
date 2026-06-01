@@ -1,5 +1,6 @@
 raw/
 prcd/
+!prcd/datacleanup.ipynb
 results/
 __pycache__/
 *.pyc
@@ -7,4 +8,4 @@ __pycache__/
 results/
 prcd/
 ".DS_Store"
-!prcd/datacleanup.ipynb
+.claude
