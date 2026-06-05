@@ -1425,6 +1425,7 @@ dependencies = [
     { name = "pandas" },
     { name = "pathlib" },
     { name = "scanpy" },
+    { name = "scikit-learn" },
     { name = "scipy" },
     { name = "seaborn" },
 ]
@@ -1440,6 +1441,7 @@ requires-dist = [
     { name = "pandas", specifier = ">=3.0.3" },
     { name = "pathlib", specifier = ">=1.0.1" },
     { name = "scanpy", specifier = ">=1.12.1" },
+    { name = "scikit-learn", specifier = ">=1.8.0" },
     { name = "scipy", specifier = ">=1.17.1" },
     { name = "seaborn", specifier = ">=0.13.2" },
 ]
