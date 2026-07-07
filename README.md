@@ -5,9 +5,13 @@
 
 ---
 
-## Overview
+## Abstract
 
-This project investigates how cis-regulatory element (CRE) activity shapes innate lymphoid cell (ILC) identity and lineage differentiation, using paired ATAC-seq and RNA-seq data from the ImmGen consortium (Yoshida et al., 2019).
+Using paired ATAC-seq and RNA-seq data from the ImmGen consortium, we demonstrate that enhancers exhibit significantly
+greater chromatin accessibility variability across ILC subtypes than promoters.
+Correlation-based CRE–gene mapping reliably links ATAC-seq peaks to gene expression, and reveals that ILC-specific genes are predominantly associated with enhancer elements rather than promoters.
+Together, these findings support a model in which differential enhancer activity, rather than promoter usage, underlies ILC lineagespecific
+gene expression programs.
 
 ---
 
@@ -59,7 +63,7 @@ This project investigates how cis-regulatory element (CRE) activity shapes innat
 | [1_4_C](Notebooks/1_Aufgabe/1_4_CRE_Classification/1_4_C.ipynb) | CRE activity across lineages | Lineage-specific CRE clusters identified |
 | [1_4_D](Notebooks/1_Aufgabe/1_4_CRE_Classification/Aufgabe_1_4_D_CRE_Validation_1.ipynb) | Validation via signal/variance | Enhancers confirmed as more variable than promoters in signal space |
 
-> **Conclusion:** CREs were classified into promoters (≤2 kb from TSS) and enhancers (>2 kb) based on TSS distance. Enhancers show higher cross-cell variance, consistent with their cell-type-specific regulatory role.
+> **Conclusion:** In 1.2., CREs were classified into promoters (≤2 kb from TSS) and enhancers (>2 kb) based on TSS distance. Here, Enhancers show higher cross-cell variance, consistent with their cell-type-specific regulatory role.
 
 ---
 
@@ -119,7 +123,7 @@ This project investigates how cis-regulatory element (CRE) activity shapes innat
 
 > *How do differences in CRE activity between related cell types influence cellular identity and lineage differentiation?*
 
-Using paired ATAC-seq and RNA-seq data from the ImmGen consortium, we demonstrate that enhancers exhibit significantly greater chromatin accessibility variability across ILC subtypes than promoters (Mann-Whitney U, p = 5.87e-14). Correlation-based CRE–gene mapping reliably links ATAC-seq peaks to gene expression, and reveals that ILC-specific genes are predominantly associated with enhancer elements rather than promoters. Together, these findings support a model in which **differential enhancer activity, rather than promoter usage, underlies ILC lineage-specific gene expression and identity**.
+Using paired ATAC-seq and RNA-seq data from the ImmGen consortium, we demonstrate that enhancers exhibit significantly greater chromatin accessibility variability across ILC subtypes than promoters. Correlation-based CRE–gene mapping reliably links ATAC-seq peaks to gene expression, and reveals that ILC-specific genes are predominantly associated with enhancer elements rather than promoters. Together, these findings support a model in which **differential enhancer activity, rather than promoter usage, underlies ILC lineage-specific gene expression and identity**.
 
 ---
 
