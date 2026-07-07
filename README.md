@@ -99,7 +99,7 @@ gene expression programs.
 | [2_3_D](Notebooks/2_Aufgabe/2_3%20CRE%E2%80%93Gene%20Association%20via%20Correlation/Aufgabe%202_3_D.ipynb) | Closest CRE per gene | Closest associated CRE identified per gene; CREs associated with single genes only |
 | [2_3_E](Notebooks/2_Aufgabe/2_3%20CRE%E2%80%93Gene%20Association%20via%20Correlation/Aufgabe%202_3_E.ipynb) | ILC-specific gene CRE analysis | ILC-specific genes predominantly linked to enhancer elements |
 
-> **Conclusion:** Pearson correlation-based CRE–gene mapping reveals that association density peaks proximal to the TSS and decays with distance. Strikingly, all significantly correlated CREs are enhancers — promoters show no significant pairwise correlation with gene expression across ILC subtypes, consistent with their constitutive activity. ILC-specific genes are preferentially associated with enhancer elements.
+> **Conclusion:** correlation-based CRE–gene association reveals that association density peaks proximal to the TSS and decays with distance. Strikingly, all significantly correlated CREs are enhancers — promoters show no significant pairwise correlation with gene expression across ILC subtypes, consistent with their constitutive activity. ILC-specific genes are preferentially associated with enhancer elements.
 
 ---
 
@@ -128,8 +128,13 @@ gene expression programs.
 Enhancers show significantly higher chromatin accessibility variability across ILC subtypes compared to promoters, suggesting that enhancer activity, (rather than promoter
 accessibility), drives lineage-specific CRE differences.
 
+<img width="1800" height="1800" alt="image" src="https://github.com/user-attachments/assets/9b58c1af-d3a8-4f99-bc90-a764b2529944" />
+
 ** ILC-Specific genes are pre-dominantly regulated by enhancers** 
 Among the 100 ILCspecific genes with the highest variability, 20 show significant CRE-gene associations via correlation analysis. The associated CREs are predominantly enhancers, consistent with enhancer-driven regulation of ILC-specific gene expression programs.
+
+<img width="2100" height="1800" alt="image" src="https://github.com/user-attachments/assets/8629d772-a23b-4630-b1c0-884a26bd4730" />
+
 
 ---
 
