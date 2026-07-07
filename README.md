@@ -1,7 +1,8 @@
-# topic04_team04 — How do differences in CRE activity between related cell types influence cellular identity and lineage differentiation?
+# How do differences in CRE activity between related cell types influence cellular identity and lineage differentiation?
 
-**Team:** Jannik, Ansgar, Sina, Ronja  
-**Data:** ImmGen ATAC-seq & RNA-seq across ~90 immune cell types  
+**Team:** Sina Berthold, Ronja Hornschuh, Ansgar Jahn & Jannik Maurus
+**Supervisor** Dr. Alexander Sasse
+**Tutor** Simon Westermann
 
 ---
 
@@ -119,11 +120,16 @@ gene expression programs.
 
 ---
 
-## Synthesis: Answering the Core Question
+## Answering the Core Question
 
 > *How do differences in CRE activity between related cell types influence cellular identity and lineage differentiation?*
 
-Using paired ATAC-seq and RNA-seq data from the ImmGen consortium, we demonstrate that enhancers exhibit significantly greater chromatin accessibility variability across ILC subtypes than promoters. Correlation-based CRE–gene mapping reliably links ATAC-seq peaks to gene expression, and reveals that ILC-specific genes are predominantly associated with enhancer elements rather than promoters. Together, these findings support a model in which **differential enhancer activity, rather than promoter usage, underlies ILC lineage-specific gene expression and identity**.
+**ILC lineage specificty is driven by the activity of enhancers and not by promoters** 
+Enhancers show significantly higher chromatin accessibility variability across ILC subtypes compared to promoters, suggesting that enhancer activity, (rather than promoter
+accessibility), drives lineage-specific CRE differences.
+
+** ILC-Specific genes are pre-dominantly regulated by enhancers** 
+Among the 100 ILCspecific genes with the highest variability, 20 show significant CRE-gene associations via correlation analysis. The associated CREs are predominantly enhancers, consistent with enhancer-driven regulation of ILC-specific gene expression programs.
 
 ---
 
