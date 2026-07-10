@@ -258,4 +258,4 @@ Enhancers show significantly higher chromatin accessibility variability across I
 
 Among the 100 ILC-specific genes with the highest variability, 20 show significant CRE-gene associations via correlation analysis. The associated CREs are predominantly enhancers, consistent with enhancer-driven regulation of ILC-specific gene expression.
 
-→ [See_in_Notebook](Notebooks/Conclusion/Proposal_questions_with_more_genes.ipynb)
+→ [See_in_Notebook](Notebooks/Conclusion/Proposal%20questions%20with%20more%20genes.ipynb) Notebooks/Conclusion/Proposal questions with more genes.ipynb
