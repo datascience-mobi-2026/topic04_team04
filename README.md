@@ -100,7 +100,7 @@ Re-analysis confirmed the high data quality reported by Yoshida et al. — consi
 <details>
 <summary><b>Result & Conclusion</b></summary>
 
-Enhancers exhibit significantly higher cross-cell-type variability than promoters (Mann-Whitney U, p = 5.87e-14), suggesting that enhancer activity — not promoter accessibility — drives lineage-specific chromatin differences.
+Enhancers exhibit significantly higher cross-cell-type variability than promoters, suggesting that enhancer activity — not promoter accessibility — drives lineage-specific chromatin differences.
 
 </details>
 
@@ -147,7 +147,7 @@ PCA of ATAC-seq signal across all immune cell types reveals clear separation of 
 <details>
 <summary><b>Result & Conclusion</b></summary>
 
-CREs were classified into promoters (≤2 kb from TSS) and enhancers (>2 kb) based on TSS distance. Enhancers show higher cross-cell variance, consistent with their cell-type-specific regulatory role.
+CREs were already classified into promoters (≤2 kb from TSS) and enhancers (>2 kb) based on TSS distance (see 2_2_B). Here we (try to) show that Enhancers show higher cross-cell variance, consistent with their cell-type-specific regulatory role.
 
 </details>
 
@@ -243,7 +243,7 @@ Correlation-based CRE–gene mapping reveals that association density peaks prox
 <details>
 <summary><b>Result & Conclusion</b></summary>
 
-While Ridge regression achieves high training R² (mean 0.998), ROC analysis revealed poor generalizability (AUC ~0.62), indicating overfitting. Correlation-based association was therefore used for all downstream analyses as the more robust approach.
+While regression achieves high training R² (mean 0.998), ROC analysis revealed poor generalizability (AUC ~0.62), indicating overfitting. Correlation-based association was therefore used for all downstream analyses as the more robust approach.
 
 </details>
 
@@ -259,4 +259,4 @@ Enhancers show significantly higher chromatin accessibility variability across I
 
 Among the 100 ILC-specific genes with the highest variability, 20 show significant CRE-gene associations via correlation analysis. The associated CREs are predominantly enhancers, consistent with enhancer-driven regulation of ILC-specific gene expression.
 
-→ : [See_in_Notebook](Notebooks/Conclusion/Proposal questions with more genes.ipynb)
+→ [See_in_Notebook](Notebooks/Conclusion/Proposal_questions_with_more_genes.ipynb)
