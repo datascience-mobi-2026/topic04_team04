@@ -76,8 +76,7 @@ topic04_team04/
 <details>
 <summary><b>Result & Conclusion</b></summary>
 
-Re-analysis confirmed the high data quality reported by Yoshida et al. — consistent signal distributions across cell types with no systematic biases requiring additional normalization or sample exclusion.
-
+Re-analysis confirmed the high data quality reported by Yoshida et al. therefore consistent signal distributions across cell types with no systematic biases requiring additional normalization. 
 </details>
 
 ---
@@ -100,7 +99,7 @@ Re-analysis confirmed the high data quality reported by Yoshida et al. — consi
 <details>
 <summary><b>Result & Conclusion</b></summary>
 
-Enhancers exhibit significantly higher cross-cell-type variability than promoters, suggesting that enhancer activity — not promoter accessibility — drives lineage-specific chromatin differences.
+Enhancers exhibit significantly higher cross-cell-type variability than promoters, suggesting that enhancer activity (not promoter accessibility) drives lineage-specific chromatin differences.
 
 </details>
 
@@ -147,7 +146,7 @@ PCA of ATAC-seq signal across all immune cell types reveals clear separation of 
 <details>
 <summary><b>Result & Conclusion</b></summary>
 
-CREs were already classified into promoters (≤2 kb from TSS) and enhancers (>2 kb) based on TSS distance (see 2_2_B). Here we (try to) show that Enhancers show higher cross-cell variance, consistent with their cell-type-specific regulatory role.
+CREs were already classified into promoters (≤2 kb from TSS) and enhancers (2-100 kb from TSS + correlation with RNA-seq) primarily based on TSS distance (see 2_2_B). Here we (try to) show that Enhancers show higher cross-cell variance, consistent with their cell-type-specific regulatory role.
 
 </details>
 
@@ -191,7 +190,7 @@ Clustering of RNA-seq and ATAC-seq data independently produces similar cell type
 <details>
 <summary><b>Result & Conclusion</b></summary>
 
-RNA-seq clustering reveals 3 distinct gene expression clusters. ILC-specific genes show highly differential expression patterns already detectable at the progenitor level, suggesting that lineage-specific transcriptional clusters are established early in differentiation.
+RNA-seq clustering reveals three distinct gene expression clusters. ILC-specific genes show highly differential expression patterns already detectable at the progenitor level, suggesting that lineage-specific transcriptional clusters are established in differentiation.
 
 </details>
 
@@ -243,7 +242,7 @@ Correlation-based CRE–gene mapping reveals that association density peaks prox
 <details>
 <summary><b>Result & Conclusion</b></summary>
 
-While regression achieves high training R² (mean 0.998), ROC analysis revealed poor generalizability (AUC ~0.62), indicating overfitting. Correlation-based association was therefore used for all downstream analyses as the more robust approach.
+While regression achieves high training R², ROC analysis revealed poor generalizability (AUC ~0.62), indicating overfitting. Correlation-based association was therefore used for all downstream analyses as the more robust approach.
 
 </details>
 
