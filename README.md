@@ -57,7 +57,7 @@ topic04_team04/
 
 ---
 
-## Part 1 — Chromatin Landscape
+## Part 1 - Chromatin Landscape
 
 ### 1.1 Quality Control
 
@@ -152,7 +152,7 @@ CREs were already classified into promoters (≤2 kb from TSS) and enhancers (2-
 
 ---
 
-## Part 2 — Linking Chromatin Accessibility to Gene Expression
+## Part 2 - Linking Chromatin Accessibility to Gene Expression
 
 ### 2.1 Consistency Between Modalities
 
@@ -196,7 +196,7 @@ RNA-seq clustering reveals three distinct gene expression clusters. ILC-specific
 
 ---
 
-### 2.3 CRE–Gene Association via Correlation
+### 2.3 CRE-Gene Association via Correlation
 
 <details>
 <summary><b>Notebooks</b></summary>
@@ -220,7 +220,7 @@ Correlation-based CRE–gene mapping reveals that association density peaks prox
 
 ---
 
-### 2.4 CRE–Gene Association via Regression
+### 2.4 CRE-Gene Association via Regression
 
 <details>
 <summary><b>Notebooks</b></summary>
