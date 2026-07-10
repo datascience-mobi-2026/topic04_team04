@@ -29,7 +29,7 @@ All paths are configured via `config.py` at the repo root. Notebooks in subdirec
 
 ```python
 sys.path.append(str(Path().resolve().parent.parent.parent))
-from config import RAW, PRCD, RESULTS
+from config import RAW, PRCD, PLOTS
 ```
 
 ### Repository Structure
@@ -259,4 +259,4 @@ Enhancers show significantly higher chromatin accessibility variability across I
 
 Among the 100 ILC-specific genes with the highest variability, 20 show significant CRE-gene associations via correlation analysis. The associated CREs are predominantly enhancers, consistent with enhancer-driven regulation of ILC-specific gene expression.
 
-→ Full synthesis: [Antwort.ipynb](Notebooks/Proposal%20Frage/Antwort.ipynb)
+→ : [See_in_Notebook](Notebooks/Conclusion/Proposal questions with more genes.ipynb)
