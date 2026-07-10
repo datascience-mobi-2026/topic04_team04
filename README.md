@@ -47,8 +47,8 @@ topic04_team04/
 │   │   ├── 2_2 Gene expression profiles/
 │   │   ├── 2_3 CRE–Gene Association via Correlation/
 │   │   └── 2_4 CRE–Gene Association via Regression/
-│   └── Proposal Frage/
-│       └── Antwort.ipynb
+│   └── Conclusion/
+│       └── Proposal question.ipynb
 ├── config.py
 └── README.md
 ```
