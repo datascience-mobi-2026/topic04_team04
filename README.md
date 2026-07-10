@@ -255,7 +255,7 @@ While regression achieves high training R² (mean 0.998), ROC analysis revealed 
 
 **ILC lineage specificity is driven by enhancer activity, not promoter usage.**
 
-Enhancers show significantly higher chromatin accessibility variability across ILC subtypes compared to promoters (Mann-Whitney U, p = 5.87e-14), suggesting that differential enhancer activity drives lineage-specific CRE differences.
+Enhancers show significantly higher chromatin accessibility variability across ILC subtypes compared to promoters, suggesting that differential enhancer activity drives lineage-specific CRE differences.
 
 Among the 100 ILC-specific genes with the highest variability, 20 show significant CRE-gene associations via correlation analysis. The associated CREs are predominantly enhancers, consistent with enhancer-driven regulation of ILC-specific gene expression.
 
