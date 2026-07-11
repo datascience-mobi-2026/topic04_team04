@@ -1,6 +1,5 @@
 raw/
 prcd/
-plots/
 !prcd/datacleanup.ipynb
 results/
 __pycache__/
