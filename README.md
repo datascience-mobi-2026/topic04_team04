@@ -253,9 +253,11 @@ While regression achieves high training R², ROC analysis revealed poor generali
 > *How do differences in CRE activity between related cell types influence cellular identity and lineage differentiation?*
 
 **ILC lineage specificity is driven by enhancer activity, not promoter usage.**
-![Figure 1:](plots/chromatin_access_variability_enhancer_vs_promoter.png)
+<img src="plots/chromatin_access_variability_enhancer_vs_promoter.png" width="500">
+
 Enhancers show significantly higher chromatin accessibility variability across ILC subtypes compared to promoters, suggesting that differential enhancer activity drives lineage-specific CRE differences.
-![Figure 2:](plots/CRE_category_per_ILC_specific_gene_new.png)
+<img src="plots/CRE_category_per_ILC_specific_gene_new.png" width="500">
+
 Among the 100 ILC-specific genes with the highest variability, 20 show significant CRE-gene associations via correlation analysis. The associated CREs are predominantly enhancers, consistent with enhancer-driven regulation of ILC-specific gene expression.
 
 → [See Conclusions](Notebooks/Conclusion/Proposal%20questions.ipynb)
