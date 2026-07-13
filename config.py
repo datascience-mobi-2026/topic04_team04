@@ -1,12 +1,12 @@
 from pathlib import Path
 
-# Hier die Ordnerstruktur definieren
+# define the structure for folders
 ROOT    = Path(__file__).resolve().parent
 RAW   = ROOT / "raw"
 PRCD = ROOT / "prcd"
 PLOTS = ROOT / "plots"
 
-# Das sollte Ordner automatisch anlegen, falls sie fehlen
+# if folders should be missing, this automatically creates them
 PLOTS.mkdir(exist_ok=True)
 RAW.mkdir(exist_ok=True)
 PRCD.mkdir(exist_ok=True)
