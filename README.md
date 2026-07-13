@@ -146,7 +146,7 @@ PCA of ATAC-seq signal across all immune cell types reveals clear separation of 
 <details>
 <summary><b>Result & Conclusion</b></summary>
 
-CREs were already classified into promoters (≤2 kb from TSS) and enhancers (2-100 kb from TSS + correlation with RNA-seq) primarily based on TSS distance (see 2_2_B). Here we (try to) show that Enhancers show higher cross-cell variance, consistent with their cell-type-specific regulatory role.
+CREs were already classified into promoters (≤2 kb from TSS) and enhancers (2-100 kb from TSS + correlation with RNA-seq) primarily based on TSS distance (see 1_2_B). Here we show that Enhancers show higher cross-cell variance, consistent with their cell-type-specific regulatory role. We could not reproduce 1_2_B's categories using only ATACseq-data, indicating the intricate interplay between several biological processes of gene expression.
 
 </details>
 
